@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | Vitrine Tech</title>
+    <!-- Folha de estilos principal, compartilhada por todas as páginas -->
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Favicon personalizado -->
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+</head>
+<body id="topo">
+    <!-- Cabeçalho com logotipo e menu horizontal -->
+    <header id="cabecalho">
+        <a href="index.html"><img src="imagens/logo.svg" alt="Logotipo da Vitrine Tech" class="logo"></a>
+        <p class="slogan">Catálogo de produtos de tecnologia</p>
+        <nav id="menu-principal">
+            <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html" class="ativo">Produtos</a></li>
+        <li><a href="comparativos.html">Comparativos</a></li>
+        <li><a href="glossario.html">Glossário</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+        <h1>Produtos</h1>
+        <p>Conheça os <strong>oito produtos</strong> do nosso catálogo. Os preços são <em>ilustrativos</em>.</p>
+
+        <!-- Menu vertical com links para seções desta página -->
+        <nav id="menu-lateral">
+            <h2>Nesta página</h2>
+            <ul>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#ranking">Ranking</a></li>
+                <li><a href="#smartphone">Smartphone Nova X12</a></li>
+                <li><a href="#notebook">Notebook Atlas Pro 14</a></li>
+                <li><a href="#fone">Fone Wave ANC</a></li>
+                <li><a href="#smartwatch">Smartwatch Pulse 3</a></li>
+                <li><a href="#tablet">Tablet Lumen 11</a></li>
+                <li><a href="#console">Console Arena 5</a></li>
+                <li><a href="#camera">Câmera Foco M50</a></li>
+                <li><a href="#monitor">Monitor Curve 27</a></li>
+            </ul>
+        </nav>
+
+        <section id="categorias">
+            <h2>Categorias e subcategorias</h2>
+            <!-- Lista aninhada em três níveis -->
+            <ul class="lista-categorias">
+                <li>Celulares e vestíveis
+                    <ul>
+                        <li>Smartphones
+                            <ul>
+                                <li><a href="#smartphone">Smartphone Nova X12</a></li>
+                            </ul>
+                        </li>
+                        <li>Relógios inteligentes
+                            <ul>
+                                <li><a href="#smartwatch">Smartwatch Pulse 3</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>Computadores
+                    <ul>
+                        <li><a href="#notebook">Notebooks</a></li>
+                        <li><a href="#tablet">Tablets</a></li>
+                        <li><a href="#monitor">Monitores</a></li>
+                    </ul>
+                </li>
+                <li>Entretenimento
+                    <ul>
+                        <li><a href="#console">Consoles</a></li>
+                        <li><a href="#fone">Áudio</a></li>
+                        <li><a href="#camera">Fotografia</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section id="ranking">
+            <h2>Ranking dos mais buscados</h2>
+            <p>Contagem regressiva até o produto <strong>número 1</strong>:</p>
+            <!-- Lista ordenada invertida -->
+            <ol reversed class="ranking">
+                <li>Monitor Curve 27</li>
+                <li>Câmera Foco M50</li>
+                <li>Tablet Lumen 11</li>
+                <li>Smartwatch Pulse 3</li>
+                <li>Fone Wave ANC</li>
+                <li>Console Arena 5</li>
+                <li>Notebook Atlas Pro 14</li>
+                <li>Smartphone Nova X12</li>
+            </ol>
+        </section>
+
+        <section id="fichas">
+            <h2>Fichas dos produtos</h2>
+            <article class="ficha" id="smartphone">
+                <a href="https://www.samsung.com/br/smartphones/" target="_blank" rel="noopener noreferrer"><img src="imagens/smartphone.jpg" alt="Foto do produto Smartphone Nova X12" class="img-produto"></a>
+                <h3>Smartphone Nova X12</h3>
+                <p class="categoria">Celulares</p>
+                <p>Tela AMOLED de 6,7 polegadas, câmera tripla de 50 MP e bateria que dura o dia inteiro.</p>
+                <p class="preco"><span class="preco-antigo">R$ 3.499,00</span> <span class="promocao">R$ 2.999,00</span> <span class="selo">Promoção</span></p>
+                <ul class="caracteristicas">
+                    <li>Processador octa-core 3,2 GHz</li>
+                    <li>8 GB de RAM</li>
+                    <li>256 GB de armazenamento</li>
+                    <li>Bateria de 5.000 mAh</li>
+                </ul>
+                <p><a href="https://www.samsung.com/br/smartphones/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="notebook">
+                <a href="https://www.dell.com/pt-br" target="_blank" rel="noopener noreferrer"><img src="imagens/notebook.jpg" alt="Foto do produto Notebook Atlas Pro 14" class="img-produto"></a>
+                <h3>Notebook Atlas Pro 14</h3>
+                <p class="categoria">Computadores</p>
+                <p>Notebook leve, com menos de 1,4 kg, ideal para estudo, programação e trabalho remoto.</p>
+                <p class="preco">R$ 6.890,00</p>
+                <ul class="caracteristicas">
+                    <li>CPU de 12 núcleos</li>
+                    <li>16 GB de RAM DDR5</li>
+                    <li>SSD NVMe de 512 GB</li>
+                    <li>Tela de 14 polegadas 2K</li>
+                </ul>
+                <p><a href="https://www.dell.com/pt-br" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="fone">
+                <a href="https://www.sony.com.br/" target="_blank" rel="noopener noreferrer"><img src="imagens/fone.jpg" alt="Foto do produto Fone Wave ANC" class="img-produto"></a>
+                <h3>Fone Wave ANC</h3>
+                <p class="categoria">Áudio</p>
+                <p>Fone sem fio com cancelamento ativo de ruído e até 30 horas de reprodução.</p>
+                <p class="preco"><span class="preco-antigo">R$ 1.299,00</span> <span class="promocao">R$ 999,00</span> <span class="selo">Promoção</span></p>
+                <ul class="caracteristicas">
+                    <li>Bluetooth 5.3</li>
+                    <li>Cancelamento de ruído (ANC)</li>
+                    <li>30 h de bateria</li>
+                    <li>Carregamento USB-C</li>
+                </ul>
+                <p><a href="https://www.sony.com.br/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="smartwatch">
+                <a href="https://www.garmin.com/pt-BR/" target="_blank" rel="noopener noreferrer"><img src="imagens/smartwatch.jpg" alt="Foto do produto Smartwatch Pulse 3" class="img-produto"></a>
+                <h3>Smartwatch Pulse 3</h3>
+                <p class="categoria">Vestíveis</p>
+                <p>Relógio inteligente com monitor cardíaco, GPS integrado e resistência à água.</p>
+                <p class="preco">R$ 1.590,00</p>
+                <ul class="caracteristicas">
+                    <li>Tela AMOLED de 1,4 polegada</li>
+                    <li>GPS integrado</li>
+                    <li>Resistente à água (5 ATM)</li>
+                    <li>Bateria de até 7 dias</li>
+                </ul>
+                <p><a href="https://www.garmin.com/pt-BR/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="tablet">
+                <a href="https://www.apple.com/br/ipad/" target="_blank" rel="noopener noreferrer"><img src="imagens/tablet.jpg" alt="Foto do produto Tablet Lumen 11" class="img-produto"></a>
+                <h3>Tablet Lumen 11</h3>
+                <p class="categoria">Computadores</p>
+                <p>Tablet de 11 polegadas com caneta inclusa, ótimo para anotações e desenho digital.</p>
+                <p class="preco"><span class="preco-antigo">R$ 2.799,00</span> <span class="promocao">R$ 2.399,00</span> <span class="selo">Promoção</span></p>
+                <ul class="caracteristicas">
+                    <li>Tela de 11 polegadas 120 Hz</li>
+                    <li>6 GB de RAM</li>
+                    <li>128 GB de armazenamento</li>
+                    <li>Caneta stylus inclusa</li>
+                </ul>
+                <p><a href="https://www.apple.com/br/ipad/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="console">
+                <a href="https://www.playstation.com/pt-br/" target="_blank" rel="noopener noreferrer"><img src="imagens/console.jpg" alt="Foto do produto Console Arena 5" class="img-produto"></a>
+                <h3>Console Arena 5</h3>
+                <p class="categoria">Games</p>
+                <p>Console de nova geração com gráficos em 4K, SSD ultrarrápido e controle sem fio.</p>
+                <p class="preco">R$ 3.999,00</p>
+                <ul class="caracteristicas">
+                    <li>GPU de 10 TFLOPS</li>
+                    <li>SSD de 1 TB</li>
+                    <li>Resolução 4K a 120 FPS</li>
+                    <li>Controle sem fio incluso</li>
+                </ul>
+                <p><a href="https://www.playstation.com/pt-br/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="camera">
+                <a href="https://www.canon.com.br/" target="_blank" rel="noopener noreferrer"><img src="imagens/camera.jpg" alt="Foto do produto Câmera Foco M50" class="img-produto"></a>
+                <h3>Câmera Foco M50</h3>
+                <p class="categoria">Fotografia</p>
+                <p>Câmera mirrorless compacta, com sensor de 24 MP e gravação de vídeo em 4K.</p>
+                <p class="preco"><span class="preco-antigo">R$ 5.490,00</span> <span class="promocao">R$ 4.790,00</span> <span class="selo">Promoção</span></p>
+                <ul class="caracteristicas">
+                    <li>Sensor APS-C de 24 MP</li>
+                    <li>Vídeo 4K a 30 FPS</li>
+                    <li>Estabilização de imagem</li>
+                    <li>Wi-Fi e Bluetooth</li>
+                </ul>
+                <p><a href="https://www.canon.com.br/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+            <article class="ficha" id="monitor">
+                <a href="https://www.lg.com/br/" target="_blank" rel="noopener noreferrer"><img src="imagens/monitor.jpg" alt="Foto do produto Monitor Curve 27" class="img-produto"></a>
+                <h3>Monitor Curve 27</h3>
+                <p class="categoria">Periféricos</p>
+                <p>Monitor curvo de 27 polegadas com 165 Hz, ideal para jogos e edição de vídeo.</p>
+                <p class="preco">R$ 1.899,00</p>
+                <ul class="caracteristicas">
+                    <li>Tela de 27 polegadas QHD</li>
+                    <li>Taxa de 165 Hz</li>
+                    <li>Tempo de resposta de 1 ms</li>
+                    <li>Entradas HDMI e DisplayPort</li>
+                </ul>
+                <p><a href="https://www.lg.com/br/" target="_blank" rel="noopener noreferrer">Visitar site oficial do fabricante</a> | <a href="comparativos.html#tabela-precos">Comparar preço</a></p>
+            </article>
+        </section>
+
+        <p class="voltar"><a href="#topo">&uarr; Voltar ao topo</a></p>
+    </main>
+
+    <!-- Rodapé com identificação do aluno -->
+    <footer id="rodape">
+        <hr>
+        <p>&copy; 2026 Vitrine Tech &ndash; Catálogo fictício para fins educacionais.</p>
+        <p>Desenvolvido por <strong>Honeilton Freitas Mendes</strong> &ndash; IFPI &amp; disciplina IAW.</p>
+    </footer>
+</body>
+</html>

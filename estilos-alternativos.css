@@ -1,0 +1,418 @@
+/* ==========================================================
+   Vitrine Tech - Tema alternativo (claro, verde e laranja)
+   Paleta: #fdfaf3 (fundo), #ffffff (cartões), #0f8a5f (destaque),
+           rgb(230, 115, 0) (violeta), white (texto), #ff4d6d (promoção)
+   ========================================================== */
+
+/* Fonte importada do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ---------- Seletores de tags (herança para todo o site) ---------- */
+body {
+    margin: 0;
+    background-color: #fdfaf3;
+    color: #1f2d26;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Seletores agrupados: títulos compartilham a mesma fonte */
+h1, h2, h3 {
+    font-family: 'Merriweather', 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.4rem;
+    color: #0f8a5f;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 1.7rem;
+    color: rgb(230, 115, 0);
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 6px;
+}
+
+/* Cascata: h3 especializa a cor herdada do grupo */
+h3 {
+    font-size: 1.2rem;
+    color: #1f2d26;
+}
+
+p {
+    text-align: justify;
+}
+
+em {
+    font-style: italic;
+    color: #2b6e52;
+}
+
+strong {
+    font-weight: 700;
+    color: #0f8a5f;
+}
+
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #0f8a5f, transparent);
+}
+
+pre {
+    font-family: 'Courier New', monospace;
+    font-size: 15px;
+}
+
+/* ---------- Links e pseudoclasses ---------- */
+a:link {
+    color: #0f8a5f;
+    text-decoration: none;
+}
+
+a:visited {
+    color: rgb(230, 115, 0);
+}
+
+a:focus {
+    outline: 2px dashed #ffd166;
+}
+
+a:hover {
+    color: #ffd166;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #ff4d6d;
+}
+
+/* ---------- IDs: áreas específicas ---------- */
+#cabecalho {
+    background-image: linear-gradient(135deg, #fdfaf3, #c7f0dc, #ffe0b3);
+    padding: 15px 40px;
+    text-align: center;
+}
+
+#menu-principal ul {
+    list-style-type: none;
+    margin: 10px 0 0 0;
+    padding: 0;
+}
+
+/* Menu horizontal */
+#menu-principal li {
+    display: inline;
+    margin: 0 6px;
+}
+
+#menu-principal a {
+    display: inline-block;
+    padding: 8px 18px;
+    font-family: 'Merriweather', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    color: #1f2d26;
+    border-radius: 20px;
+}
+
+#menu-principal a:hover,
+#menu-principal a.ativo {
+    background-color: #0f8a5f;
+    color: #fdfaf3;
+    text-decoration: none;
+}
+
+#conteudo {
+    width: 85%;
+    margin: 0 auto;
+    padding: 20px 0 40px 0;
+}
+
+/* Banner com imagem de fundo */
+#banner {
+    background-image: url('imagens/banner.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 90px 40px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+#banner h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+}
+
+#banner p {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Menu vertical (links internos) */
+#menu-lateral {
+    background-color: #ffffff;
+    padding: 10px 25px;
+    border-left: 4px solid #0f8a5f;
+    width: 260px;
+    border-radius: 8px;
+}
+
+#menu-lateral ul {
+    list-style-type: square;
+}
+
+#rodape {
+    background-color: #1f2d26;
+    color: #9aa3c7;
+    text-align: center;
+    font-size: 14px;
+    padding: 10px 20px 25px 20px;
+}
+
+#rodape p {
+    text-align: center;
+}
+
+/* ---------- Classes ---------- */
+.logo {
+    width: 240px;
+    height: auto;
+}
+
+.slogan {
+    text-align: center;
+    font-style: italic;
+    letter-spacing: 3px;
+    color: #2b6e52;
+    margin: 0;
+}
+
+/* Cartões de destaque (inline-block, sem flex/grid) */
+.cartao {
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    margin: 1%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+
+.cartao h3 {
+    font-size: 1rem;
+}
+
+.img-cartao {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.ficha {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+.img-produto {
+    float: left;
+    width: 220px;
+    height: 220px;
+    margin: 0 25px 10px 0;
+    border-radius: 10px;
+}
+
+.img-larga {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.miniatura {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+}
+
+.categoria {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    color: rgb(230, 115, 0);
+    margin: 0;
+}
+
+/* Formatações de preço, promoção e características */
+.preco {
+    font-family: 'Merriweather', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0f8a5f;
+    text-align: left;
+}
+
+.preco-antigo {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.promocao {
+    color: #ff4d6d;
+    font-weight: 700;
+}
+
+.selo {
+    background-color: #ff4d6d;
+    color: #1f2d26;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 8px;
+    border-radius: 10px;
+}
+
+.caracteristicas {
+    list-style-image: url('imagens/marcador.svg');
+    color: #333333;
+}
+
+.lista-vantagens {
+    list-style-type: disc;
+}
+
+.lista-categorias ul {
+    list-style-type: circle;
+}
+
+.lista-categorias ul ul {
+    list-style-type: square;
+}
+
+.ranking {
+    font-family: 'Merriweather', sans-serif;
+    font-weight: 600;
+}
+
+.passos {
+    list-style-type: upper-roman;
+}
+
+.referencias {
+    list-style-type: lower-alpha;
+}
+
+.codigo {
+    background-color: #1f2d26;
+    color: #7CFC00;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.termo {
+    background-color: #ffffff;
+    padding: 5px 20px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.voltar {
+    text-align: right;
+    font-weight: 600;
+}
+
+/* ---------- Tabelas ---------- */
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #0f8a5f;
+    margin: 15px 0;
+}
+
+.tabela th,
+.tabela td {
+    border: 1px solid #c9d9cf;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+.tabela th {
+    background-color: #0f8a5f;
+    color: #fdfaf3;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+/* Linhas zebradas */
+.tabela tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.tabela tbody tr:nth-child(even) {
+    background-color: #eef7f1;
+}
+
+.tabela-separada {
+    border-collapse: separate;
+    border-spacing: 8px;
+    border: 2px solid rgb(230, 115, 0);
+    border-radius: 10px;
+}
+
+.tabela-separada th,
+.tabela-separada td {
+    border: 1px solid rgb(230, 115, 0);
+    padding: 10px 16px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.tabela-separada tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+.centro {
+    text-align: center;
+}
+
+.direita {
+    text-align: right;
+}
+
+.destaque {
+    background-color: #ffd166;
+    color: #fdfaf3;
+    font-weight: 700;
+}
+
+.observacao {
+    font-style: italic;
+    color: #9aa3c7;
+}
+
+.sem-promo {
+    color: gray;
+}
+
+#tabela-complexa th {
+    text-align: center;
+}
